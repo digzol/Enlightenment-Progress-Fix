@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+  <name>Enlightenment Progress Fix</name>
+  <modVersion>1.0.1</modVersion>
+  <author>Digzol</author>
+  <packageId>Digzol.EnlightenmentProgressFix</packageId>
+  <description>Fixes an issue with Perspective Shift and Psycasts2 where pawns with a diety-based ideology couldn't progress towards enlightenment.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+		</li>
+    <li>
+      <packageId>ferny.PerspectiveShift</packageId>
+      <displayName>Perspective Shift</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3686618980</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>astryl.Psycasts</packageId>
+      <displayName>Psycasts²</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3761869362</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>ferny.PerspectiveShift</li>
+    <li>astryl.Psycasts</li>
+  </loadAfter>
+</ModMetaData>
